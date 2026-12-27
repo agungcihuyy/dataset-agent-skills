@@ -1,4 +1,3 @@
-# Rahasia / Environment (JANGAN PERNAH di-push ke GitHub)
 .env
 .env.*
 !.env.example
